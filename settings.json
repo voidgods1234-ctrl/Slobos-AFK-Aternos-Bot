@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "lovelyx.aternos.me",
-    "port": 11935,
+    "ip": "lovelyxSMP.aternos.me",
+    "port": 39801,
     "version": "",
     "try-creative": false
   },
